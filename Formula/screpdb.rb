@@ -5,28 +5,28 @@
 class Screpdb < Formula
   desc "Advanced StarCraft: Brood War replay reporting tool (CLI + local dashboard)"
   homepage "https://github.com/marianogappa/screpdb"
-  version "2.7.1"
+  version "2.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/marianogappa/screpdb/releases/download/v2.7.1/screpdb-darwin-arm64"
-      sha256 "0104ea44b4c4a10e83d60edd3263a895e183a3fb9ad95bea88f578ad700c6339"
+      url "https://github.com/marianogappa/screpdb/releases/download/v2.8.0/screpdb-darwin-arm64"
+      sha256 "add8938a8f184673b28ce4c536efc77ebdedbf4d9e7fd45d627c8688a3029e6e"
     end
     on_intel do
-      url "https://github.com/marianogappa/screpdb/releases/download/v2.7.1/screpdb-darwin-amd64"
-      sha256 "dd0313fd273806df9c7c4ea2e67e4af3d73c04c4c9508ba7a689a9f0ea9b7fe3"
+      url "https://github.com/marianogappa/screpdb/releases/download/v2.8.0/screpdb-darwin-amd64"
+      sha256 "cbb511aa3d81d22831bd7cf9f8d0f7dcfe5ec1ad845c2bbf83899e212a67fe42"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/marianogappa/screpdb/releases/download/v2.7.1/screpdb-linux-arm64"
-      sha256 "9d3fac348fc715a327dd9d66cc1f7016003cece48c003f9e1d28f7ee26e96dc5"
+      url "https://github.com/marianogappa/screpdb/releases/download/v2.8.0/screpdb-linux-arm64"
+      sha256 "905b555b22a407e1c58e3e737fe1bc346fd2706622a8254722b627aaadab779b"
     end
     on_intel do
-      url "https://github.com/marianogappa/screpdb/releases/download/v2.7.1/screpdb-linux-amd64"
-      sha256 "b8746fbbe24346c35e6bb9f99cd0036fcde787774c5d98bea39ab5901fbed670"
+      url "https://github.com/marianogappa/screpdb/releases/download/v2.8.0/screpdb-linux-amd64"
+      sha256 "7ed74d5df76a8c7d5be609cc5cf3dcd04f2edbf4ba8b4705080e4b4e42c95e2a"
     end
   end
 
